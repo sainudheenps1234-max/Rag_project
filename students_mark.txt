@@ -1,0 +1,106 @@
+STUDENT MARK DETAILS
+
+Student 1
+Student ID : ST001
+Name       : Arun Kumar
+Gender     : Male
+Course     : BCA
+Semester   : 5
+English    : 78
+Mathematics: 82
+Programming: 75
+Database   : 88
+Networking : 80
+Total      : 403
+Percentage : 80.6%
+Grade      : A
+
+Student 2
+Student ID : ST002
+Name       : Anjali S
+Gender     : Female
+Course     : BCA
+Semester   : 5
+English    : 65
+Mathematics: 72
+Programming: 68
+Database   : 75
+Networking : 70
+Total      : 350
+Percentage : 70.0%
+Grade      : B
+
+Student 3
+Student ID : ST003
+Name       : Meera Nair
+Gender     : Female
+Course     : BCA
+Semester   : 5
+English    : 89
+Mathematics: 91
+Programming: 85
+Database   : 94
+Networking : 88
+Total      : 447
+Percentage : 89.4%
+Grade      : A+
+
+Student 4
+Student ID : ST004
+Name       : Rahul Raj
+Gender     : Male
+Course     : BCA
+Semester   : 5
+English    : 55
+Mathematics: 61
+Programming: 58
+Database   : 64
+Networking : 60
+Total      : 298
+Percentage : 59.6%
+Grade      : C
+
+Student 5
+Student ID : ST005
+Name       : Fathima P
+Gender     : Female
+Course     : BCA
+Semester   : 5
+English    : 76
+Mathematics: 80
+Programming: 73
+Database   : 85
+Networking : 78
+Total      : 392
+Percentage : 78.4%
+Grade      : B+
+
+Student 6
+Student ID : ST006
+Name       : Vishnu V
+Gender     : Male
+Course     : BCA
+Semester   : 5
+English    : 92
+Mathematics: 87
+Programming: 90
+Database   : 95
+Networking : 93
+Total      : 457
+Percentage : 91.4%
+Grade      : A+
+
+Student 7
+Student ID : ST007
+Name       : Amritha K
+Gender     : Female
+Course     : BCA
+Semester   : 5
+English    : 68
+Mathematics: 74
+Programming: 70
+Database   : 66
+Networking : 72
+Total      : 350
+Percentage : 70.0%
+Grade      : B
